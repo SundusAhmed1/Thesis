@@ -1,0 +1,21 @@
+# ---- NEVER upload patient data or anything derived from it per patient ----
+*.csv
+*.xlsx
+*.xls
+*.npy
+*.npz
+*.pkl
+*.parquet
+data/
+results/
+
+# figures are made by the scripts; add them by hand only if you want them in the repo
+*.png
+*.pdf
+
+# Python / editor clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.venv/
